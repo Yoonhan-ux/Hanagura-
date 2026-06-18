@@ -1,0 +1,23 @@
+{
+  "name": "花の蔵 Hanagura",
+  "short_name": "Hanagura",
+  "description": "Le Trésor des Fleurs — Collection Enchantée",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0508",
+  "theme_color": "#0d0508",
+  "orientation": "portrait-primary",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
